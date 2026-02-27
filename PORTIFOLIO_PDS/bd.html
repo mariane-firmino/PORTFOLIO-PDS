@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Dados</title>
+    <link rel="stylesheet" href="css/bd.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo2.png" alt="" style="height: 75px;">
+            <img src="img/iff.png" alt="" style="height: 60px; right: 0;">
+        </div>
+        <div class="titulo">
+            <h1>Banco de Dados</h1>
+            <p>A seguir alguns conceitos importantes para o banco de dados.</p>
+        </div>
+    </header>
+
+    <!--Conteúdo da matéria-->
+    <section class="bd-container">
+
+        <div class="conteudo">
+            <h3>O que é Banco de Dados?</h3>
+            <p>É uma coleção de dados relacionados para um fim específico.</p>
+
+            <h3>Propriedades:</h3>
+            <ul>
+                <li>Representa algum aspecto do mundo real;</li>
+                <li>Possui objetivo específico;</li>
+                <li>Possui grupos de usuários interessados;</li>
+                <li>Pode ser qualquer tamanho e complexidade;</li>
+            </ul>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que são Dados?</h3>
+            <p>Dados: Fatos conhecidos que podem ser registrados e possuem significado implícito. (como se fosse
+                o
+                tipo
+                de
+                uma variável). EX.:</p>
+            <ul>
+                <li>Nome, Telefone, Endereço</li>
+            </ul>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que são Informações?</h3>
+            <p>É o dado que foi submetido a algum tipo de tratamento e permite tomar algum tipo de decisão. (o
+                que
+                foi
+                colocado na variável). EX.:</p>
+            <ul>
+                <li>Nome: Ana</li>
+            </ul>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que é um Sistema de Banco de Dados (SBD)?</h3>
+            <p>É um sistema computadorizado de manutenção de registros.</p>
+            <h2>Conjunto:</h2>
+            <ul>
+                <li>Hardware;</li>
+                <li>Software;</li>
+                <li>Usuários;</li>
+                <li>Dados.</li>
+            </ul>
+        </div>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que é um Sistema de Gerenciamento de Banco de Dados (SGBD)?</h3>
+            <p>Um conjunto de programas que permitem armazenar, modificar e extrair informações de um banco de
+                dados.</p>
+            <ul>
+                <li>Software livre= mySQL</li>
+                <li>Software proprietário= Oracle</li>
+            </ul>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que são Tabelas?</h3>
+            <p>Conjuntos de linhas e colunas.</p><br>
+
+            <h3>O que são Registros?</h3>
+            <p>Também conhecidas como linha ou tupla, são os relacionamentos entre um conjunto de valores para
+                cada
+                atributo.</p><br>
+
+            <h3>O que são Campos(Colunas)?</h3>
+            <p>Representam um atributo; e estão relacionadas a um domínio.</p>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que são Chaves Primárias(PK)?</h3>
+            <p>É um atributo ou conjunto de atributos que identifica exclusivamente cada registro em uma tabela.
+            </p>
+            <h3>Tipos de Chaves Primárias:</h3>
+            <ul>
+                <li>Chave Primária Simples: composta por um único atributo. Ex.: CPF, RG, etc.</li>
+                <li>Chave Primária Composta: composta por dois ou mais atributos. Ex.: Código do curso + Código
+                    do
+                    aluno.
+                </li>
+            </ul>
+
+            <h3>O que são Chaves Estrangeiras?</h3>
+            <p>É um atributo ou conjunto de atributos que estabelece uma ligação entre duas tabelas,
+                referenciando a
+                chave
+                primária de outra tabela.</p>
+        </div>
+
+
+        <div class="conteudo">
+            <h3>O que são Relacionamentos?</h3>
+            <p>É a associação entre entidades de uma base de dados.</p>
+            <h3>Tipos de Relacionamentos:</h3>
+            <ul>
+                <li><strong>Um para Um (1:1):</strong> Quando um objeto de uma entidade está relacionado a
+                    apenas um
+                    objeto
+                    da outra entidade.</li>
+                <li><strong>Um para Muitos (1:N):</strong> Quando um objeto de uma entidade está relacionado a
+                    vários
+                    objetos da outra entidade.</li>
+                <li><strong>Muitos para Muitos (N:N):</strong> Quando vários objetos de uma entidade estão
+                    relacionados a
+                    vários objetos da outra entidade.</li>
+            </ul>
+        </div>
+
+        <div class="conteudo">
+            <h3>O que é Normalização?</h3>
+            <p>É um conjunto de regras aplicadas à modelagem de banco de dados para reduzir a redundância e
+                melhorar
+                a
+                integridade dos dados.</p>
+            <h3>Formas Normais:</h3>
+            <ul>
+                <li><strong>Primeira Forma Normal(1FN):</strong> Os atributos compostos, multivalorados e
+                    repetidos
+                    devem
+                    ser desfeitos e novas tabelas criadas.</li>
+                <li><strong>Segunda Forma Normal(2FN):</strong> Estar na 1FN; Todos os atributos que não são
+                    chave
+                    devem
+                    depender totalmente da chave primária.</li>
+                <li><strong>Terceira Forma Normal(3FN):</strong> Estar na 2FN; Todos os atributos que não são
+                    chave
+                    devem
+                    depender apenas da chave primária.</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="titulo">
+        <h1>Modelagem de Dados</h1>
+        <p>Iniciando com a parte prática.</p>
+    </div>
+
+    <!--Modelagem-->
+
+    <section class="bd-modelagem">
+        <div class="modelagem">
+            <h3>Modelo Conceitual (DER)</h3>
+            <p>É nesse modelo que construimos a base para o banco de dados.</p>
+            <p><strong>Entidades </strong>são objetos da realidade trazidas para dentro do banco de dados, e são
+                representadas por um retângulo.</p>
+
+            <br>
+            <hr>
+            <br>
+
+            <h3>Exemplo:</h3>
+            <h4>Projetar um Banco de Dados aplicando especialização, satisfazendo as seguintes restrições e
+                requisitos:</h4>
+            <p>Para um Vendedor, armazenar seu id, nome, telefone e comissão; </p>
+            <p>Para o Técnico, armazenar seu id, nome, telefone e especialidade;</p>
+            <p>Para um Cliente, armazenar o seu código, nome, endereço e limite de crédito. Um vendedor
+                pode atender muitos cliente e um cliente pode ser atendido vários vendedores;</p>
+            <p>Para uma peça, armazenar seu código, descrição, preço quantidade em estoque e o
+                número do armazém onde a peça está estocada. Uma peça somente pode estar estocada num
+                único armazém. Para um armazém, armazenar seu código e endereço; </p>
+            <p> Para um pedido, armazenar seu número, data, código, nome e endereço do cliente, que
+                fez o pedido e o id do vendedor para cálculo da comissão. Além disso, para cada item do
+                pedido armazenar o código da peça, id do técnico que fará a instalação, quantidade e preço
+                cotado. Há somente um cliente por pedido e um vendedor;</p>
+        </div>
+
+        <div class="modelagem">
+            <h3>Modelo Lógico(DER)</h3>
+            <p>É nesse modelo que iremos apresentar de forma visual, por meio de um Diagrama de Entidade
+                Relacional (DER), o que fizemos no Modelo de Entidade Relacional (MER)</p>
+            <img src="img/DER1.png" alt="">
+        </div>
+
+        <div class="cont-modelagem">
+            <div class="modelagem">
+                <h3>Script SQL de Criação de Tabelas</h3>
+                <p><strong>-- Criação de um banco de dados:</strong></p>
+                <p style="color: rgb(215, 232, 117);">CREATE DATABASE bd_sistema_escolar;</p>
+
+                <p><strong>-- Criação de tabelas:</strong></p>
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE turma( <br>
+                    turm_codigo INT(5) AUTO_INCREMENT, <br>
+                    turm_nome VARCHAR(50) NOT NULL, <br>
+                    PRIMARY KEY pk_turma(turm_codigo), <br>
+                    UNIQUE KEY uk_turma_nome(turm_nome) <br>
+                    );</p>
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE aluno( <br>
+                    alun_matricula INT(5) AUTO_INCREMENT, <br>
+                    alun_nome VARCHAR(50) NOT NULL, <br>
+                    alun_data_nasc DATE, <br>
+                    alun_sexo CHAR(1), <br>
+                    turm_codigo INT(5) NOT NULL, <br>
+                    PRIMARY KEY pk_aluno(alun_matricula), <br>
+                    FOREIGN KEY fk_aluno_turma(turm_codigo) <br>REFERENCES turma(turm_codigo) <br>
+                    );
+                </p style="color: rgb(215, 232, 117);">
+
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE disciplina( <br>
+                    disc_codigo INT(5) AUTO_INCREMENT, <br>
+                    disc_nome VARCHAR(50) NOT NULL, <br>
+                    disc_carga_hora INT(2),<br>
+                    PRIMARY KEY pk_disciplina(disc_codigo), <br>
+                    UNIQUE KEY uk_disciplina_nome(disc_nome) <br>
+                    );
+                </p>
+
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE professor( <br>
+                    prof_matricula INT(5) AUTO_INCREMENT, <br>
+                    prof_nome VARCHAR(50) NOT NULL, <br>
+                    prof_area VARCHAR(50) NOT NULL, <br>
+                    PRIMARY KEY pk_professor(prof_matricula) <br>
+                    );
+                </p>
+
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE telefone( <br>
+                    tele_codigo INT(5) AUTO_INCREMENT, <br>
+                    tele_celular VARCHAR(25) NOT NULL,<br>
+                    prof_matricula INT(5) NOT NULL,<br>
+                    PRIMARY KEY pk_telefone(tele_codigo),<br>
+                    UNIQUE KEY uk_telefone_celular(tele_celular) <br>
+                    );
+                </p>
+
+                <p style="color: rgb(215, 232, 117);">
+                    CREATE TABLE aula( <br>
+                    prof_matricula INT(5) NOT NULL, <br>
+                    turm_codigo INT(5) NOT NULL, <br>
+                    disc_codigo INT(5) NOT NULL, <br>
+                    aula_dh_inicio TIMESTAMP NOT NULL, <br>
+                    aula_dh_fim TIMESTAMP NOT NULL,<br>
+                    PRIMARY KEY pk_aula(prof_matricula, turm_codigo, disc_codigo), <br>
+                    FOREIGN KEY fk_aula_professor(prof_matricula) REFERENCES professor(prof_matricula), <br>
+                    FOREIGN KEY fk_aula_turma(turm_codigo) REFERENCES turma(turm_codigo), <br>
+                    FOREIGN KEY fk_aula_disciplina(disc_codigo) REFERENCES disciplina(disc_codigo), <br>
+                    UNIQUE KEY uk_aula_inicio_fim(aula_dh_inicio, aula_dh_fim) <br>
+                    );
+                </p>
+            </div>
+            <div class="modelagem">
+                <p><strong>-- Inserção de dados nas tabelas:</strong></p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO turma(turm_nome) VALUES("2º ANO"),("3º ANO");
+                </p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO aluno(alun_nome, alun_data_nasc, alun_sexo, turm_codigo) <br>VALUES("MARIANE",
+                    "2008-12-14", "F", 1), <br>("FABRINI", "2008-10-20", "F", 1), <br>("GRAZI", "2009-02-08", "F", 1),
+                    ("LAÍS", "2009-01-18", "F", 1), <br>("MARIA", "2008-09-24", "F", 1),
+                    <br>("MATHEUS", "2007-10-03", "M", 2), <br>("CARLOS", "2007-05-16", "M", 2), <br>("TEO",
+                    "2007-11-08", "M",
+                    2), ("PEDRO", "2007-06-23", "M", 2), <br>("JOÃO", "2007-03-17", "M", 2);
+                </p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO disciplina(disc_nome, disc_carga_hora) VALUES("MATEMATICA", 5), <br>("BANCO DE DADOS",
+                    4), ("LOGICA DE PROGRAMAÇÃO", 6), <br>("PORTUGUÊS", 10), ("SOCIOLOGIA", 2) ;
+                </p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO professor(prof_nome, prof_area) <br>VALUES("NEEEMIAS", "INFORMÁTICA"), <br>("LEVI",
+                    "INFORMÁTICA"), <br>("CÍCERO", "MATEMÁTICA"), <br>("RAMIRO", "PORTUGUÊS"), <br>("LEONARDO",
+                    "SOCIOLOGIA");
+                </p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO telefone(tele_celular, prof_matricula) <br>VALUES("(69) 9999-1234", 1), ("(69)
+                    9999-4567", 2), <br>("(69) 9999-9865", 3), ("(69) 6859-7775", 4), <br>("(69) 9977-0954", 5);
+                </p>
+                <br>
+                <p style="color: rgb(215, 232, 117);">
+                    INSERT INTO aula(prof_matricula, turm_codigo, disc_codigo, aula_dh_inicio, aula_dh_fim)
+                    <br>VALUES(1, 1, 2, "2025-10-29 08:40:00", "2025-10-29 10:40:00"), <br>(4, 2, 3, "2025-10-28
+                    08:40:00",
+                    "2025-10-28 10:40:00"), <br>(3, 2, 2, "2025-10-29 10:40:00", "2025-10-29 11:30:00"), <br>(5, 1, 5,
+                    "2025-10-20 10:40:00", "2025-10-20 12:20:00"), <br>(3, 1, 2, "2025-10-25 09:40:00", "2025-10-25
+                    11:40:00");
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="titulo">
+        <h1>Comandos MySQL</h1>
+        <p>Comandos usados no MySQL para criar e manipular um banco de dados.</p>
+    </div>
+    <!--Consultas SQL-->
+    <section class="bd-comandos">
+        <div class="comandos">
+            <h3><strong>SELECT</strong></h3>
+            <p>Busca e filtra valores de um banco de dados.</p> <br>
+            <p>EX.: Usando a tabela “cliente”, escreva uma consulta (SELECT) que liste os clientes em ordem alfabética
+                com nº de celular cadastrado<br></p>
+            <p style="color: rgb(215, 232, 117);">
+                SELECT <br>
+                c.clie_nome AS "Cliente", <br>
+                c.clie_telefone AS "N° Celular" <br>
+                FROM cliente c WHERE c.clie_telefone IS NOT NULL ORDER BY c.clie_nome;
+            </p>
+
+
+        </div>
+
+        <div class="comandos">
+            <h3><strong>INSERT</strong></h3>
+            <p>Insere valores em tabelas que já existem.</p> <br>
+            <p>EX.: Usando a tabela “disciplina”, insira 5 dados de nome e carga horária de qualque disciplina.</p>
+            <p style="color: rgb(215, 232, 117);">
+                INSERT INTO disciplina(disc_nome, disc_carga_hora) VALUES("MATEMATICA", 5), ("BANCO DE DADOS",
+                4), ("LOGICA DE PROGRAMAÇÃO", 6), ("PORTUGUÊS", 10), ("SOCIOLOGIA", 2) ;
+            </p>
+        </div>
+
+        <div class="comandos">
+            <h3><strong>UPDATE</strong></h3>
+            <p>Atualiza valores em tabelas que já existem.</p> <br>
+            <p>EX.: Usando a tabela “condutor”, atualize a situação para "Irregular" todos que tiverem o id = 11.</p>
+            <p style="color: rgb(215, 232, 117);">
+                UPDATE condutor
+                SET cond_situacao = 'IRREGULAR'
+                WHERE cond_id = 11;
+            </p>
+
+        </div>
+
+        <div class="comandos">
+            <h3><strong>DELET</strong></h3>
+            <p>Deleta valores em tabelas que já existem.</p> <br>
+            <p>EX.: Usando a tabela “veiculo”, delete os dados cobre o veiculo com a placa ABC-1234.</p>
+            <p style="color: rgb(215, 232, 117);">
+                DELETE FROM veiculo
+                WHERE veic_placa = 'ABC-1234';
+            </p>
+        </div>
+
+        <div class="comandos">
+            <h3><strong>WHERE</strong></h3>
+            <p>Estabelece uma condição, "aonde".</p> <br>
+            <p>EX.: </p>
+            <p style="color: rgb(215, 232, 117);">
+                SELECT
+                prod_nome AS "PRODUTO",
+                prod_preco_unitario AS "PREÇO UNITÁRIO",
+                prod_desconto AS "DESCONTO",
+                (prod_preco_unitario - prod_desconto) AS "SUBTRAÇÃO"
+                FROM produto
+                WHERE prod_desconto >= 10;
+            </p>
+        </div>
+
+        <div class="comandos">
+            <h3><strong>GROUP BY</strong></h3>
+            <p>Junta as linhas que tem o mesmo valor.</p> <br>
+            <p>EX.: Usando a tabela “vendas”, mostre todos os vendedores sem repertir seus nomes.
+            </p>
+            <p style="color: rgb(215, 232, 117);">
+                SELECT vendedor AS 'vendedores'
+                FROM vendas
+                GROUP BY vendedor;
+            </p>
+        </div>
+    </section>
+
+
+</body>
+
+</html>

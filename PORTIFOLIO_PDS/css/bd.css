@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    min-height: 100vh;
+}
+
+.logo {
+    display: flex;
+    margin-left: 20px;
+    justify-content: space-between;
+    padding: 2px;
+}
+
+.titulo {
+    padding: 30px;
+    text-align: center;
+}
+h3{
+    color: #210196;
+    font-size: 20px;
+}
+
+.bd-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 15px;
+    margin-right: 5px;
+}
+
+.conteudo {
+    background: #2c5364;
+    padding: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    min-width: 30%;
+    max-width: 30%;
+    line-height: 1.6;
+    border-radius: 10px;
+}
+
+.conteudo li {
+    margin-left: 5px;
+}
+
+.bd-modelagem {
+    margin-left: 15px;
+}
+
+.modelagem {
+    background: #2c5364;
+    padding: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    border-radius: 10px;
+}
+
+.modelagem img {
+    width: 40%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cont-modelagem {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.bd-comandos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 15px;
+    margin-right: 5px;
+}
+.comandos {
+    margin-bottom: 10px;
+    background: #2c5364;
+    padding: 40px;
+    width: 50vh;
+    border-radius: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.comandos:hover{
+    transform: scale(1.1); 
+}
+
+@media screen and (max-width: 800px) {
+    .bd-container{
+        flex-direction: column;
+        align-content: center;
+    }
+    .conteudo {
+        min-width: 80%;
+    }
+    .modelagem img{
+        width: 90%;
+    }
+}
