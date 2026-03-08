@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Programação Orientada a Objetos</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Programação Orientada a Objetos</h1>
+    </header>
+
+    <section class="container">
+
+        <h2>1. Conceitos Fundamentais</h2>
+
+        <div class="card">
+            <h3>Classe e Objeto</h3>
+
+            <p><b>Classe:</b> é um modelo que define como um objeto será criado.</p>
+            <p>Exemplo: classe Carro define cor, modelo e velocidade.</p>
+
+            <p><b>Objeto:</b> é a instância criada a partir da classe.</p>
+            <p>Exemplo: meuCarro com cor vermelho e modelo Civic.</p>
+        </div>
+
+        <div class="card">
+            <h3>Atributos e Métodos</h3>
+
+            <p><b>Atributos:</b> características do objeto.</p>
+
+            <ul>
+                <li>cor</li>
+                <li>modelo</li>
+                <li>velocidade</li>
+            </ul>
+
+            <p><b>Métodos:</b> ações que o objeto pode realizar.</p>
+
+            <ul>
+                <li>acelerar()</li>
+                <li>frear()</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Construtor</h3>
+
+            <p>É um método especial usado para criar um objeto.</p>
+
+            <ul>
+                <li>Define valores iniciais</li>
+                <li>Exemplo: velocidade começa em 0</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Encapsulamento</h3>
+
+            <p>Protege os dados da classe.</p>
+
+            <ul>
+                <li>Evita alterações erradas</li>
+                <li>Organiza o código</li>
+                <li>Usa métodos get e set</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Herança</h3>
+
+            <p>Uma classe pode herdar características de outra.</p>
+
+            <p>Exemplo:</p>
+
+            <ul>
+                <li>Animal → classe pai</li>
+                <li>Cachorro → classe filha</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Polimorfismo</h3>
+
+            <p>O mesmo método pode ter comportamentos diferentes.</p>
+
+            <ul>
+                <li>Cachorro → latir</li>
+                <li>Gato → miar</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Abstração</h3>
+
+            <p>Mostra apenas as informações importantes do sistema e esconde os detalhes.</p>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <h2>2. Modelagem - Mini Sistema Biblioteca</h2>
+
+        <div class="card">
+
+            <h3>Diagrama simples de classe</h3>
+
+            <img src="img/diagrama.png" alt="Diagrama de classe da biblioteca" style="width: 50%;">
+            <h3>Implementação em código</h3>
+
+            <pre>
+class Livro {
+
+String titulo;
+String autor;
+boolean disponivel;
+
+public Livro(String titulo, String autor){
+this.titulo = titulo;
+this.autor = autor;
+this.disponivel = true;
+}
+
+public void emprestar(){
+if(disponivel){
+disponivel = false;
+System.out.println("Livro emprestado");
+} else {
+System.out.println("Livro não disponível");
+}
+}
+
+public void devolver(){
+disponivel = true;
+System.out.println("Livro devolvido");
+}
+
+}
+</pre>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Aplicação dos pilares da POO</h3>
+
+            <p><b>Encapsulamento:</b> protege os dados da classe.</p>
+            <p>private String nome;</p>
+
+            <p><b>Herança:</b> permite que uma classe herde características de outra.</p>
+            <p>class Cachorro extends Animal
+            <p>
+            </p>class Gato extends Animal</p>
+
+            <p><b>Polimorfismo:</b> um método pode funcionar de formas diferentes.</p>
+            <p>@Override
+            <p>
+
+            </p>public void fazerSom()</p>
+
+            <p><b>Abstração:</b> mostra apenas o que é importante no sistema.</p>
+            <p>A classe Animal representa a ideia geral de um animal, mostrando apenas o essencial.</p>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <h2>3. Reflexão Técnica</h2>
+
+        <div class="card">
+
+            <h3>Por que POO é essencial para sistemas grandes?</h3>
+
+            <p>Porque organiza o código em classes, facilitando entender, manter e melhorar o sistema.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Problemas sem encapsulamento</h3>
+
+            <ul>
+                <li>qualquer parte pode alterar os dados</li>
+                <li>mais erros no sistema</li>
+                <li>código desorganizado</li>
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Quando herança pode virar problema?</h3>
+
+            <ul>
+                <li>quando usada sem necessidade</li>
+                <li>quando a classe filha não combina com a classe pai</li>
+                <li>mudanças na classe pai podem quebrar o sistema</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+
+    </footer>
+
+</body>
+
+</html>
